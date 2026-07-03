@@ -55,7 +55,7 @@ export const channelsAPI = {
   create: (data: { name: string; description?: string; genre?: string }) =>
     apiClient.post('/channels', data),
   update: (id: string, data: any) => apiClient.patch(`/channels/${id}`, data),
-  delete: (id: string) => apiClient.delete(/channels/),
+  delete: (id: string) => apiClient.delete("/channels/" + id),
   control: (id: string, action: 'start' | 'stop' | 'pause' | 'restart') =>
     apiClient.post(`/channels/${id}/control`, { action }),
 };

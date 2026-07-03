@@ -202,7 +202,7 @@ export default function Channels() {
                 )}
 
                 <button onClick={() => handleControl(ch.id, 'stop')} className="btn-danger text-sm py-2 px-3 flex items-center gap-1.5"><HiStop className="w-4 h-4"/></button>
-                <button onClick={() => handleDelete(ch.id)} className="btn-danger text-sm py-2 px-3 flex items-center gap-1.5 bg-red-800"><HiTrash className="w-4 h-4"/></button>
+                <button onClick={() => handleDelete(ch.id)} className="btn-danger text-sm py-2 px-3 flex items-center gap-1.5 bg-red-800"><HiTrash className="w-4 h-4"/><span className="hidden md:inline">Delete</span></button>
               </div>
             </div>
           </div>
